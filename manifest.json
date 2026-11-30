@@ -4,9 +4,15 @@
     "mods",
     "config",
     "scripts",
-    "kubejs"
+    "kubejs",
+    "resourcepacks"
   ],
   "files": [
+    {
+      "path": "mods/L_Enders_Cataclysm-3.16.jar",
+      "url": "https://github.com/BOBDG111/Nexoria-modpack/releases/download/large-mods/L_Enders_Cataclysm-3.16.jar",
+      "sha256": "ac1028f4bfaa2629d80ce3c1f26e28ceec2e6f2aaaac3bb03dd8957856d2e7ca"
+    },
     {
       "path": "mods/.connector/Axiom-5.4.2-for-MC1.20.1$axiomclientapi_mapped_srg_1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/.connector/Axiom-5.4.2-for-MC1.20.1%24axiomclientapi_mapped_srg_1.20.1.jar",
@@ -1171,6 +1177,11 @@
       "path": "mods/zenith_optimizer-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/zenith_optimizer-1.0.0.jar",
       "sha256": "ddecaa262942eac0539a5d768ee33bc54796198caf907e402210a0311d2123b5"
+    },
+    {
+      "path": "resourcepacks/ภาษาไทยสระไม่ลอย 1.20.x (ไอติม).zip",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/resourcepacks/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A5%E0%B8%AD%E0%B8%A2%201.20.x%20(%E0%B9%84%E0%B8%AD%E0%B8%95%E0%B8%B4%E0%B8%A1).zip",
+      "sha256": "f2781515d787ba78d6be015b9c92347ac3e6979d1c3bb7432f665428095f7296"
     }
   ]
 }
