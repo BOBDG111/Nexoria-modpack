@@ -46,6 +46,10 @@ for (const folder of MANAGED_DIRS) {
 
 const manifest = {
   modpackVersion: new Date().toISOString().slice(0, 10).replace(/-/g, '.'),
+  forgeInstaller: {
+    fileName: 'forge-1.20.1-47.4.23-installer.jar',
+    url: 'https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.23/forge-1.20.1-47.4.23-installer.jar'
+  },
   managedDirs: MANAGED_DIRS,
   files
 }
