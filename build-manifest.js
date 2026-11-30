@@ -8,7 +8,7 @@ const REPO_NAME = 'Nexoria-modpack'
 const BRANCH = 'main'
 
 const BASE_URL = `https://raw.githubusercontent.com/${GITHUB_USER}/${REPO_NAME}/${BRANCH}`
-const MANAGED_DIRS = ['mods', 'config', 'scripts', 'kubejs'] // โฟลเดอร์ที่ต้องการให้ระบบเช็คและอัปเดต
+const MANAGED_DIRS = ['mods', 'config', 'scripts', 'kubejs',  'resourcepacks'] // โฟลเดอร์ที่ต้องการให้ระบบเช็คและอัปเดต
 
 const EXTERNAL_FILES = [
   {
