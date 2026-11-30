@@ -1,0 +1,28 @@
+name: Auto Update Modpack Manifest
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Generate Manifest
+        run: node build-manifest.js
+
+      - name: Commit and Push if manifest changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'chore: auto-update manifest.json [skip ci]'
+          file_pattern: 'manifest.json'
