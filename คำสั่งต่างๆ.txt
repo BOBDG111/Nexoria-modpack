@@ -10,3 +10,13 @@ node build-manifest.js
 git add .
 git commit -m "Update modpack"
 git push -u origin main	
+
+git checkout -B main
+git fetch origin
+git reset --soft origin/main
+
+node build-manifest.js
+git add .
+git commit -m "Update modpack"
+
+git push -u origin main
