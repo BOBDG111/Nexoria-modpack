@@ -1,0 +1,12 @@
+อัปเดต Modpack (mods, config, scripts, kubejs, resourcepacks)
+node build-manifest.js
+git add .
+git commit -m "Update modpack"
+git push
+
+(หากขึ้น error [rejected] main -> main (fetch first) ให้รันชุดนี้แทน):
+git pull origin main --rebase
+node build-manifest.js
+git add .
+git commit -m "Update modpack"
+git push -u origin main	
