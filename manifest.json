@@ -58,16 +58,6 @@
       "sha256": "7ac0e9872cd50f011242f18e7a52a485eaf4b6443ab7a4f20de555050741e566"
     },
     {
-      "path": "mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar",
-      "sha256": "a3cfe00b1d7d783df87feed5371353a72d9520c34f75469685090ea4e876c85f"
-    },
-    {
-      "path": "mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar.input",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar.input",
-      "sha256": "1acd9eeb74c4891e039c27e1d07c7f56573d50d36379ebf6f74076458d2d60cf"
-    },
-    {
       "path": "mods/.connector/convenientdecor-0.4.3$omega-config-base-1.4.0+1.20.1_mapped_srg_1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/.connector/convenientdecor-0.4.3%24omega-config-base-1.4.0%2B1.20.1_mapped_srg_1.20.1.jar",
       "sha256": "b60711749dd4269324963180e03df4589176e809ab268d7f297733fd2531d174"
@@ -178,319 +168,19 @@
       "sha256": "644f81fcfe11e318bb7df865f593c273c24beabcd0ef8647ce2b2bcfe2a9714e"
     },
     {
+      "path": "mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar",
+      "sha256": "a3cfe00b1d7d783df87feed5371353a72d9520c34f75469685090ea4e876c85f"
+    },
+    {
+      "path": "mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar.input",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/.connector/WI-Zoom-1.6-MC1.20.1_mapped_srg_1.20.1.jar.input",
+      "sha256": "1acd9eeb74c4891e039c27e1d07c7f56573d50d36379ebf6f74076458d2d60cf"
+    },
+    {
       "path": "mods/.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/.jar",
       "sha256": "fc1a8d75ac1f057235aa0ae793ec9d6f2c770e892ff788aa4c14cbbbb3c07926"
-    },
-    {
-      "path": "mods/AI-Improvements-1.20-0.5.2.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/AI-Improvements-1.20-0.5.2.jar",
-      "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"
-    },
-    {
-      "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ApothicAttributes-1.20.1-1.3.7.jar",
-      "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
-    },
-    {
-      "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
-      "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11"
-    },
-    {
-      "path": "mods/Axiom-5.4.2-for-MC1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Axiom-5.4.2-for-MC1.20.1.jar",
-      "sha256": "e54ca8ea6e74c0ba2840199b1b12eff2ad564d74c1239f155dcfec74e61792e9"
-    },
-    {
-      "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/BadOptimizations-2.4.1-1.20.1.jar",
-      "sha256": "3da53cdf856757d9ec7df0be86bc23b2c7d67a019b490f8f64317d4d9b77cac8"
-    },
-    {
-      "path": "mods/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
-      "sha256": "84bbfe8fa25a453dae3a8e6c46e8e129f48f7d9df58e33bb7f3d28b90f591b3f"
-    },
-    {
-      "path": "mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
-      "sha256": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67"
-    },
-    {
-      "path": "mods/BuildersDelight-1.20.1-v.1.3.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/BuildersDelight-1.20.1-v.1.3.jar",
-      "sha256": "de45e0ed47536a2d08b79049f8223ad94a74bbad6edcd8da9f622686a598bcf4"
-    },
-    {
-      "path": "mods/CNPC-Gecko-Addon-1.20.1-1.0.6.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CNPC-Gecko-Addon-1.20.1-1.0.6.jar",
-      "sha256": "cf00aa889803793e2e647394c19ce96941bba6a43eb5efe1d4dcfa65d120a5ba"
-    },
-    {
-      "path": "mods/ChilloutGacha-1.3.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutGacha-1.3.0.jar",
-      "sha256": "919ef1c8038175ba1fae585c612055d2b8168a6bfb5cf7acf2831d54665dc7a7"
-    },
-    {
-      "path": "mods/ChilloutHorseFishMarket-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutHorseFishMarket-1.0.1.jar",
-      "sha256": "324f2006dd9c99d5a5f7598543444fc4e532cc2a9c33c13a9a2d1ffcc3295d3a"
-    },
-    {
-      "path": "mods/ChilloutInteract-Forge-1.20.1-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutInteract-Forge-1.20.1-1.0.0.jar",
-      "sha256": "0ff11c9ca44280e0702cf4b39534503ddc5c8d26b2308f928580a2891ab2a8e1"
-    },
-    {
-      "path": "mods/ChilloutLOD-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutLOD-1.0.1.jar",
-      "sha256": "6995ac7d3cee5b180827e906aed074a6e6595b8208de36d0fbf7f19230128909"
-    },
-    {
-      "path": "mods/ChilloutMedia-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutMedia-1.0.0.jar",
-      "sha256": "7befa1f2de0db68cd15b176acb59fc76585cbf2e700932b4a11dfad6fa42115b"
-    },
-    {
-      "path": "mods/ChilloutNPCMagic-1.1.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutNPCMagic-1.1.1.jar",
-      "sha256": "da107eef48b6e4d16f35b4c7db841a130d2209177fb7f9405b32d00daf251481"
-    },
-    {
-      "path": "mods/ChilloutNPCOptimizer-1.2.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutNPCOptimizer-1.2.0.jar",
-      "sha256": "5fd599e6e389104d144159fec8f583fed53e90430a5aab88f24be76d614c64cc"
-    },
-    {
-      "path": "mods/ChilloutOptimizer-1.5.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutOptimizer-1.5.0.jar",
-      "sha256": "bfac4467945cce85436b9a06211a629f0cff94e6116b51ae881e798881692863"
-    },
-    {
-      "path": "mods/Chimes-v2.1.1-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Chimes-v2.1.1-1.20.1-Forge.jar",
-      "sha256": "7c2f03be44170898ba1013c5eb1e9ad1d199efa2d6877bfd396be0c3736fae59"
-    },
-    {
-      "path": "mods/Chunky-1.3.146.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Chunky-1.3.146.jar",
-      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
-    },
-    {
-      "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Clumps-forge-1.20.1-12.0.0.4.jar",
-      "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
-    },
-    {
-      "path": "mods/Connector-1.0.0-beta.49+1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Connector-1.0.0-beta.49%2B1.20.1.jar",
-      "sha256": "e39acd37e162eb48cdfc6ae64776c13507a5ec3d4dd76ae4f39b5b79ca24d431"
-    },
-    {
-      "path": "mods/Corgilib-Forge-1.20.1-4.0.3.5.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Corgilib-Forge-1.20.1-4.0.3.5.jar",
-      "sha256": "6879c214e0793278e14105b70d085ba218551c39daa78c846273030278bef350"
-    },
-    {
-      "path": "mods/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
-      "sha256": "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e"
-    },
-    {
-      "path": "mods/CreateNumismatics-1.1.0+forge-mc1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CreateNumismatics-1.1.0%2Bforge-mc1.20.1.jar",
-      "sha256": "f37d91367b2adecdae67cc27b15fa902584d1241607990809d6388d3c59014fd"
-    },
-    {
-      "path": "mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
-      "sha256": "b91ca5cd028b1c919e28851b984edd61874d44ad8038cdeee87315d2656cb292"
-    },
-    {
-      "path": "mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260227.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260227.jar",
-      "sha256": "3756bed8a2b8b2a45fd8ba8aab2be54b0ea3d2e258819426f65e00a5f83ef4d9"
-    },
-    {
-      "path": "mods/CutThrough-v8.0.2-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CutThrough-v8.0.2-1.20.1-Forge.jar",
-      "sha256": "cb0301d2fd82b48eacbd65e841bedd2fd1523997f9e1b2ca7d54bab201634a56"
-    },
-    {
-      "path": "mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar",
-      "sha256": "03ae31ac7f33a8c396560bf00188ec3fe78febf77d6930dd814cf18a14a29477"
-    },
-    {
-      "path": "mods/DiagonalWalls-v8.0.4-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DiagonalWalls-v8.0.4-1.20.1-Forge.jar",
-      "sha256": "683d681b285167193fc6017a422c3cf08332993dda1a92f64088ca4fa9a8597c"
-    },
-    {
-      "path": "mods/DiagonalWindows-v8.1.5-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DiagonalWindows-v8.1.5-1.20.1-Forge.jar",
-      "sha256": "8cfc28e4e054b17e1492c86356c97cd5bc29773c1b29e30a5b56de2ed526e329"
-    },
-    {
-      "path": "mods/DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar",
-      "sha256": "b38cd5118887acc351b4944b6ea6affeaab91ab93c44ec2df537d91d902c5e78"
-    },
-    {
-      "path": "mods/DustyDecorations_1.20.1Forge_V1.13.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DustyDecorations_1.20.1Forge_V1.13.jar",
-      "sha256": "621256a87b4e8e370e20c16359eb91587e7e52efb8ed06b417b24f3eff2cd075"
-    },
-    {
-      "path": "mods/FarmOreZoneMod-1.5.7.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/FarmOreZoneMod-1.5.7.jar",
-      "sha256": "f0340dd38632f806f2f83bff9aeb96af20f46287cca96adf9ee9a6d3498bc4f6"
-    },
-    {
-      "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/FarmersDelight-1.20.1-1.3.4.jar",
-      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
-    },
-    {
-      "path": "mods/FastItemFrames-v20.1.5-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/FastItemFrames-v20.1.5-1.20.1-Forge.jar",
-      "sha256": "c9da6bf662a33cba03d4a71c145490ec10918df041222116ab7fa582aaa73752"
-    },
-    {
-      "path": "mods/Fastload-Reforged-mc1.20.1-3.4.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Fastload-Reforged-mc1.20.1-3.4.0.jar",
-      "sha256": "038a5fa1c044d5afae22502ca1444eeb1a700d34a224996c25f233524ae35a7a"
-    },
-    {
-      "path": "mods/GameStages-Forge-1.20.1-15.0.2.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/GameStages-Forge-1.20.1-15.0.2.jar",
-      "sha256": "a52c0afa9cefba434c43f884abba717f4fac73cc0c9472514cd8ada3f32f5e6f"
-    },
-    {
-      "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
-      "sha256": "dedd857b1ee356f002471ec97a2174c7d193d6d1aede60782d0bbe2c241b2a7f"
-    },
-    {
-      "path": "mods/Iceberg-1.20.1-forge-1.1.25.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Iceberg-1.20.1-forge-1.1.25.jar",
-      "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
-    },
-    {
-      "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
-      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035"
-    },
-    {
-      "path": "mods/InvisibleNumbers-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/InvisibleNumbers-1.0.0.jar",
-      "sha256": "e8c58f5ce5019ec0c9356581f6949b1f3d8f6047efe9b029a8bed669dc0742f8"
-    },
-    {
-      "path": "mods/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
-      "sha256": "d2542d083c6c40ab47a3e8b69e68624b075ff73646e9071dfa83f86624557238"
-    },
-    {
-      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
-    },
-    {
-      "path": "mods/NoChatReports-FORGE-1.20.1-v2.2.3.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/NoChatReports-FORGE-1.20.1-v2.2.3.jar",
-      "sha256": "1f6505721ce6a78ce46e662f65fc81646705f82f169e9b7565951d1965d51672"
-    },
-    {
-      "path": "mods/OctoLib-FORGE-0.5.0.1+1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/OctoLib-FORGE-0.5.0.1%2B1.20.1.jar",
-      "sha256": "5bb146c691f2c5054752f006a61aab6335ecb1cd9718a9643733de5367971047"
-    },
-    {
-      "path": "mods/Optimi-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Optimi-1.0.0.jar",
-      "sha256": "41c62bcd55a231d4b61f07b81a8f2b0976ee65327a043554175ece1904a31755"
-    },
-    {
-      "path": "mods/ParCool-1.20.1-3.4.3.3.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ParCool-1.20.1-3.4.3.3.jar",
-      "sha256": "2ddef8752b5a1428035b95f29e62c81e33b80d37851681e1b928d8a01615c6e7"
-    },
-    {
-      "path": "mods/Paxi-1.20-Forge-4.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Paxi-1.20-Forge-4.0.jar",
-      "sha256": "dd18dd9696d099137b170076676e8411e3d8385af15941f68472f21167266f1a"
-    },
-    {
-      "path": "mods/Pehkui-3.8.2+1.20.1-forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Pehkui-3.8.2%2B1.20.1-forge.jar",
-      "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc"
-    },
-    {
-      "path": "mods/Placebo-1.20.1-8.6.3.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Placebo-1.20.1-8.6.3.jar",
-      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
-    },
-    {
-      "path": "mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
-      "sha256": "f3077a9f817629b8e8929c1951042d1a1adc62d30b72adebd54d2b074a4faf4f"
-    },
-    {
-      "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Searchables-forge-1.20.1-1.0.3.jar",
-      "sha256": "461add180eb595004d3c9f5ac0ce337752e403077f96b38304800eadf01fb825"
-    },
-    {
-      "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
-      "sha256": "a50357b4982132522f48afc6fa625c453359390f8180e4c72f6288ecd46dee3c"
-    },
-    {
-      "path": "mods/SkniroFurniture-1.5.2-1.20.1-Forge.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SkniroFurniture-1.5.2-1.20.1-Forge.jar",
-      "sha256": "157e1d32621d96d9fdd69533b6032e4372ecc73a63702c9f000e80081402ba3c"
-    },
-    {
-      "path": "mods/SomeMoreBlocks@forge-1.20.1-1.0.7-bp.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SomeMoreBlocks%40forge-1.20.1-1.0.7-bp.jar",
-      "sha256": "e7190fc06a6a3692f7ddfae0d5681f746ae23feb66bfd097b49060eb39683a0b"
-    },
-    {
-      "path": "mods/SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
-      "sha256": "2736ac2dd52a7b3a188df454e61a4154cd36e273fa770f3ab89dcf6e732e88ad"
-    },
-    {
-      "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
-      "sha256": "c77a13e3879f9f991cf592abac60ad0c6d2ed17f5ff697ec2db3872b22902d4a"
-    },
-    {
-      "path": "mods/Twigs-1.20.1-3.1.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Twigs-1.20.1-3.1.1.jar",
-      "sha256": "5adc1265827dcc0534940523a57366e9d58ba72800021b667469e02d48cf6640"
-    },
-    {
-      "path": "mods/WEFastJoin-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/WEFastJoin-1.1.0.jar",
-      "sha256": "8e94c6c3e2d5ea84f46d1b0bf5dc1e4954ee323adccb7aeaee1b0c95ed27db0d"
-    },
-    {
-      "path": "mods/WI-Zoom-1.6-MC1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/WI-Zoom-1.6-MC1.20.1.jar",
-      "sha256": "989d5653dfec7a1b355d62ceb2fb7c6c2ce5b6a912934f6b8c891c7d3d270d59"
-    },
-    {
-      "path": "mods/WorldEditCUI-1.20+01.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/WorldEditCUI-1.20%2B01.jar",
-      "sha256": "6e1edd597a62bd70b552925b0d97fcee4527d93300d107554aaf087b98348f09"
-    },
-    {
-      "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/YungsApi-1.20-Forge-4.0.6.jar",
-      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
     },
     {
       "path": "mods/aaa_particles-forge-1.20.1-2.2.3.jar",
@@ -501,6 +191,11 @@
       "path": "mods/accessories-neoforge-1.0.0-beta.48+1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/accessories-neoforge-1.0.0-beta.48%2B1.20.1.jar",
       "sha256": "1da10e840cbbf08338a1690c3045d21a6b7c46681fa69ef3054698c97cb98e0d"
+    },
+    {
+      "path": "mods/AI-Improvements-1.20-0.5.2.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/AI-Improvements-1.20-0.5.2.jar",
+      "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"
     },
     {
       "path": "mods/alexscaves-2.0.2.jar",
@@ -528,6 +223,11 @@
       "sha256": "421074f4dbb3fd8a5446c03378be70f14bd95feb56b8de7f992b89a5851a8c6d"
     },
     {
+      "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ApothicAttributes-1.20.1-1.3.7.jar",
+      "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
+    },
+    {
       "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/appleskin-forge-mc1.20.1-2.5.1.jar",
       "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
@@ -548,9 +248,24 @@
       "sha256": "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab"
     },
     {
+      "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11"
+    },
+    {
+      "path": "mods/Axiom-5.4.2-for-MC1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Axiom-5.4.2-for-MC1.20.1.jar",
+      "sha256": "e54ca8ea6e74c0ba2840199b1b12eff2ad564d74c1239f155dcfec74e61792e9"
+    },
+    {
       "path": "mods/azurelib-neo-1.20.1-3.1.12.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/azurelib-neo-1.20.1-3.1.12.jar",
       "sha256": "482d12cdcba5c029e8c22fd34c4913edc22b0ba1f5c5121613f0974192323fb7"
+    },
+    {
+      "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/BadOptimizations-2.4.1-1.20.1.jar",
+      "sha256": "3da53cdf856757d9ec7df0be86bc23b2c7d67a019b490f8f64317d4d9b77cac8"
     },
     {
       "path": "mods/balm-forge-1.20.1-7.3.42.jar",
@@ -568,6 +283,21 @@
       "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1"
     },
     {
+      "path": "mods/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+      "sha256": "84bbfe8fa25a453dae3a8e6c46e8e129f48f7d9df58e33bb7f3d28b90f591b3f"
+    },
+    {
+      "path": "mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "sha256": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67"
+    },
+    {
+      "path": "mods/BuildersDelight-1.20.1-v.1.3.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/BuildersDelight-1.20.1-v.1.3.jar",
+      "sha256": "de45e0ed47536a2d08b79049f8223ad94a74bbad6edcd8da9f622686a598bcf4"
+    },
+    {
       "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/caelus-forge-3.2.0%2B1.20.1.jar",
       "sha256": "43cabe35f0618c0bd01af02e7568ca6f15fd32bb6a90d04c9898bb01e8dc1e81"
@@ -578,6 +308,31 @@
       "sha256": "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613"
     },
     {
+      "path": "mods/ChilloutGacha-1.3.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutGacha-1.3.0.jar",
+      "sha256": "919ef1c8038175ba1fae585c612055d2b8168a6bfb5cf7acf2831d54665dc7a7"
+    },
+    {
+      "path": "mods/ChilloutHorseFishMarket-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutHorseFishMarket-1.0.1.jar",
+      "sha256": "324f2006dd9c99d5a5f7598543444fc4e532cc2a9c33c13a9a2d1ffcc3295d3a"
+    },
+    {
+      "path": "mods/ChilloutInteract-Forge-1.20.1-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutInteract-Forge-1.20.1-1.0.0.jar",
+      "sha256": "0ff11c9ca44280e0702cf4b39534503ddc5c8d26b2308f928580a2891ab2a8e1"
+    },
+    {
+      "path": "mods/ChilloutLOD-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutLOD-1.0.1.jar",
+      "sha256": "6995ac7d3cee5b180827e906aed074a6e6595b8208de36d0fbf7f19230128909"
+    },
+    {
+      "path": "mods/ChilloutMedia-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutMedia-1.0.0.jar",
+      "sha256": "7befa1f2de0db68cd15b176acb59fc76585cbf2e700932b4a11dfad6fa42115b"
+    },
+    {
       "path": "mods/chilloutmoney-1.2.2.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/chilloutmoney-1.2.2.jar",
       "sha256": "862aef715547462e5e1c5dc9083e099507c0f83d2afe5c558b40b7c3b2bbd880"
@@ -586,6 +341,21 @@
       "path": "mods/chilloutnexoria-0.15.0.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/chilloutnexoria-0.15.0.jar",
       "sha256": "62edca7b37aa690194a97688f1de34d1a0a4af7855440a53bb4a5f35646354c2"
+    },
+    {
+      "path": "mods/ChilloutNPCMagic-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutNPCMagic-1.1.1.jar",
+      "sha256": "da107eef48b6e4d16f35b4c7db841a130d2209177fb7f9405b32d00daf251481"
+    },
+    {
+      "path": "mods/ChilloutNPCOptimizer-1.2.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutNPCOptimizer-1.2.0.jar",
+      "sha256": "5fd599e6e389104d144159fec8f583fed53e90430a5aab88f24be76d614c64cc"
+    },
+    {
+      "path": "mods/ChilloutOptimizer-1.5.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ChilloutOptimizer-1.5.0.jar",
+      "sha256": "bfac4467945cce85436b9a06211a629f0cff94e6116b51ae881e798881692863"
     },
     {
       "path": "mods/chilloutprofile-2.1.0-dev.2.jar",
@@ -608,9 +378,19 @@
       "sha256": "83e3b5bcfe229e9ae6ebd7d3c5948368299203f499ad209d853523506fe75484"
     },
     {
+      "path": "mods/Chimes-v2.1.1-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Chimes-v2.1.1-1.20.1-Forge.jar",
+      "sha256": "7c2f03be44170898ba1013c5eb1e9ad1d199efa2d6877bfd396be0c3736fae59"
+    },
+    {
       "path": "mods/chipped-forge-1.20.1-3.0.7.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/chipped-forge-1.20.1-3.0.7.jar",
       "sha256": "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63"
+    },
+    {
+      "path": "mods/Chunky-1.3.146.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Chunky-1.3.146.jar",
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
     },
     {
       "path": "mods/citadel-2.6.3-1.20.1.jar",
@@ -623,9 +403,24 @@
       "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
     },
     {
+      "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+    },
+    {
+      "path": "mods/CNPC-Gecko-Addon-1.20.1-1.0.6.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CNPC-Gecko-Addon-1.20.1-1.0.6.jar",
+      "sha256": "cf00aa889803793e2e647394c19ce96941bba6a43eb5efe1d4dcfa65d120a5ba"
+    },
+    {
       "path": "mods/connectedglass-1.1.14-forge-mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/connectedglass-1.1.14-forge-mc1.20.1.jar",
       "sha256": "a00e37b978c6d73110157879373fe3e97784bbf0c8d4e5fc8dbd9f00e1113fc0"
+    },
+    {
+      "path": "mods/Connector-1.0.0-beta.49+1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Connector-1.0.0-beta.49%2B1.20.1.jar",
+      "sha256": "e39acd37e162eb48cdfc6ae64776c13507a5ec3d4dd76ae4f39b5b79ca24d431"
     },
     {
       "path": "mods/convenientdecor-0.4.3.jar",
@@ -633,9 +428,19 @@
       "sha256": "4d6aeca33360bcfa3bdaa539323117c5a756a9f5ca2ca6332bc13ebe70bd9b58"
     },
     {
+      "path": "mods/Corgilib-Forge-1.20.1-4.0.3.5.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Corgilib-Forge-1.20.1-4.0.3.5.jar",
+      "sha256": "6879c214e0793278e14105b70d085ba218551c39daa78c846273030278bef350"
+    },
+    {
       "path": "mods/cornexpansion-forge-1.0.4.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/cornexpansion-forge-1.0.4.jar",
       "sha256": "8a715f4878daf518fe38df2af932e743317367b915e53becadfa30d33295df9e"
+    },
+    {
+      "path": "mods/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+      "sha256": "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e"
     },
     {
       "path": "mods/create-1.20.1-6.0.8.jar",
@@ -643,9 +448,29 @@
       "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
     },
     {
+      "path": "mods/CreateNumismatics-1.1.0+forge-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CreateNumismatics-1.1.0%2Bforge-mc1.20.1.jar",
+      "sha256": "f37d91367b2adecdae67cc27b15fa902584d1241607990809d6388d3c59014fd"
+    },
+    {
+      "path": "mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+      "sha256": "b91ca5cd028b1c919e28851b984edd61874d44ad8038cdeee87315d2656cb292"
+    },
+    {
       "path": "mods/curios-forge-5.14.1+1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/curios-forge-5.14.1%2B1.20.1.jar",
       "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+    },
+    {
+      "path": "mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260227.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260227.jar",
+      "sha256": "3756bed8a2b8b2a45fd8ba8aab2be54b0ea3d2e258819426f65e00a5f83ef4d9"
+    },
+    {
+      "path": "mods/CutThrough-v8.0.2-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/CutThrough-v8.0.2-1.20.1-Forge.jar",
+      "sha256": "cb0301d2fd82b48eacbd65e841bedd2fd1523997f9e1b2ca7d54bab201634a56"
     },
     {
       "path": "mods/cwb-forge-3.0.0+mc1.20.jar",
@@ -663,9 +488,34 @@
       "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455"
     },
     {
+      "path": "mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+      "sha256": "03ae31ac7f33a8c396560bf00188ec3fe78febf77d6930dd814cf18a14a29477"
+    },
+    {
+      "path": "mods/DiagonalWalls-v8.0.4-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DiagonalWalls-v8.0.4-1.20.1-Forge.jar",
+      "sha256": "683d681b285167193fc6017a422c3cf08332993dda1a92f64088ca4fa9a8597c"
+    },
+    {
+      "path": "mods/DiagonalWindows-v8.1.5-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DiagonalWindows-v8.1.5-1.20.1-Forge.jar",
+      "sha256": "8cfc28e4e054b17e1492c86356c97cd5bc29773c1b29e30a5b56de2ed526e329"
+    },
+    {
+      "path": "mods/DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar",
+      "sha256": "b38cd5118887acc351b4944b6ea6affeaab91ab93c44ec2df537d91d902c5e78"
+    },
+    {
       "path": "mods/dummmmmmy-1.20-2.0.12-forge.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/dummmmmmy-1.20-2.0.12-forge.jar",
       "sha256": "bd7f168ec56f14a25d36d9d0dc4d281e88f77b1ba678907b5c570e5c051a5ca4"
+    },
+    {
+      "path": "mods/DustyDecorations_1.20.1Forge_V1.13.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/DustyDecorations_1.20.1Forge_V1.13.jar",
+      "sha256": "621256a87b4e8e370e20c16359eb91587e7e52efb8ed06b417b24f3eff2cd075"
     },
     {
       "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
@@ -708,6 +558,26 @@
       "sha256": "11035b688bb1018a7ebfdaa868ffe6ace87e533b678dcf3b689c15f79fe1af2c"
     },
     {
+      "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/FarmersDelight-1.20.1-1.3.4.jar",
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
+    },
+    {
+      "path": "mods/FarmOreZoneMod-1.5.7.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/FarmOreZoneMod-1.5.7.jar",
+      "sha256": "f0340dd38632f806f2f83bff9aeb96af20f46287cca96adf9ee9a6d3498bc4f6"
+    },
+    {
+      "path": "mods/FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+      "sha256": "c9da6bf662a33cba03d4a71c145490ec10918df041222116ab7fa582aaa73752"
+    },
+    {
+      "path": "mods/Fastload-Reforged-mc1.20.1-3.4.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Fastload-Reforged-mc1.20.1-3.4.0.jar",
+      "sha256": "038a5fa1c044d5afae22502ca1444eeb1a700d34a224996c25f233524ae35a7a"
+    },
+    {
       "path": "mods/fastpaintings-1.20-1.2.7.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/fastpaintings-1.20-1.2.7.jar",
       "sha256": "cb7e71c87abb53d9bf66836ff3a9036dde261594e25ecbe3e140fe3153ce4358"
@@ -743,6 +613,11 @@
       "sha256": "d39cd5d6b23b86468937e306776dc70faba900072c7e359ce9348d8a3c26982e"
     },
     {
+      "path": "mods/GameStages-Forge-1.20.1-15.0.2.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/GameStages-Forge-1.20.1-15.0.2.jar",
+      "sha256": "a52c0afa9cefba434c43f884abba717f4fac73cc0c9472514cd8ada3f32f5e6f"
+    },
+    {
       "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/geckolib-forge-1.20.1-4.8.4.jar",
       "sha256": "4518779a31b6c2abb92c98b5ad17ef3d60177df68626bfc86c44de2764913c2b"
@@ -751,6 +626,11 @@
       "path": "mods/genshinstrument-1.20-1.20.1-5.0.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/genshinstrument-1.20-1.20.1-5.0.jar",
       "sha256": "b026fa16597144ae68867c4dd8f6fbe030f884088ab34b3fcf67f4e3d9d8db61"
+    },
+    {
+      "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "sha256": "dedd857b1ee356f002471ec97a2174c7d193d6d1aede60782d0bbe2c241b2a7f"
     },
     {
       "path": "mods/gpumemleakfix-fabric-1.20.1-1.8.jar",
@@ -788,6 +668,21 @@
       "sha256": "0afdcdc53b4a9c8d68a23acf86fa0896bbc31bf8fb2241a6b747cdc05e70f944"
     },
     {
+      "path": "mods/Iceberg-1.20.1-forge-1.1.25.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Iceberg-1.20.1-forge-1.1.25.jar",
+      "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035"
+    },
+    {
+      "path": "mods/immersivelanterns-forge-1.0.6-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/immersivelanterns-forge-1.0.6-1.20.1.jar",
+      "sha256": "a05339dde22dbb188ee79f634c4737667a983474580208010cf14ea9a74a414d"
+    },
+    {
       "path": "mods/immersive_armors-1.7.2+1.20.1-forge.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/immersive_armors-1.7.2%2B1.20.1-forge.jar",
       "sha256": "e4d36920377ec184648f181bfd38c44ccf53868934284265dfa081be9c788b9b"
@@ -803,9 +698,9 @@
       "sha256": "069d5dffa4060d965899e607fad725c4d80a8086cef64f1d7563259b0a070633"
     },
     {
-      "path": "mods/immersivelanterns-forge-1.0.6-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/immersivelanterns-forge-1.0.6-1.20.1.jar",
-      "sha256": "a05339dde22dbb188ee79f634c4737667a983474580208010cf14ea9a74a414d"
+      "path": "mods/InvisibleNumbers-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/InvisibleNumbers-1.0.0.jar",
+      "sha256": "e8c58f5ce5019ec0c9356581f6949b1f3d8f6047efe9b029a8bed669dc0742f8"
     },
     {
       "path": "mods/irons_lib-1.20.1-2.1.0.jar",
@@ -836,6 +731,11 @@
       "path": "mods/jauml-forge-1.20.1-2.1.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/jauml-forge-1.20.1-2.1.1.jar",
       "sha256": "65707122c8aaf7b5398975cf6be70b903227449531dae1def9b7a5420520f701"
+    },
+    {
+      "path": "mods/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
+      "sha256": "d2542d083c6c40ab47a3e8b69e68624b075ff73646e9071dfa83f86624557238"
     },
     {
       "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
@@ -906,6 +806,11 @@
       "path": "mods/litematica-fabric-1.20.1-0.15.4.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/litematica-fabric-1.20.1-0.15.4.jar",
       "sha256": "ddfcce1c069980e3f88900e69a8762548e5422511c09b323df7005ff00e80c85"
+    },
+    {
+      "path": "mods/L_Enders_Cataclysm-3.16.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/L_Enders_Cataclysm-3.16.jar",
+      "sha256": "ac1028f4bfaa2629d80ce3c1f26e28ceec2e6f2aaaac3bb03dd8957856d2e7ca"
     },
     {
       "path": "mods/malilib-fabric-1.20.1-0.16.3.jar",
@@ -983,6 +888,11 @@
       "sha256": "f1a5ae816818b001cc7bc907e342f614ada37dd52097d0f09a69b0e0f308e920"
     },
     {
+      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+    },
+    {
       "path": "mods/mowziesmobs-1.8.2.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/mowziesmobs-1.8.2.jar",
       "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c"
@@ -991,6 +901,11 @@
       "path": "mods/muffins-thai-delight-forge-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/muffins-thai-delight-forge-1.0.0.jar",
       "sha256": "b574741b76c33c634c877fbc66c63c9a547cb0e2cf11f44949d683693a8e50f9"
+    },
+    {
+      "path": "mods/NoChatReports-FORGE-1.20.1-v2.2.3.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/NoChatReports-FORGE-1.20.1-v2.2.3.jar",
+      "sha256": "1f6505721ce6a78ce46e662f65fc81646705f82f169e9b7565951d1965d51672"
     },
     {
       "path": "mods/notenoughanimations-forge-1.12.4-mc1.20.1.jar",
@@ -1003,14 +918,44 @@
       "sha256": "e944656f2671b87d52af9756c48bcfb5b90956bef1a40bf1b5fcae731a367518"
     },
     {
+      "path": "mods/OctoLib-FORGE-0.5.0.1+1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/OctoLib-FORGE-0.5.0.1%2B1.20.1.jar",
+      "sha256": "5bb146c691f2c5054752f006a61aab6335ecb1cd9718a9643733de5367971047"
+    },
+    {
       "path": "mods/oculus-mc1.20.1-1.8.0.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/oculus-mc1.20.1-1.8.0.jar",
       "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
     },
     {
+      "path": "mods/Optimi-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Optimi-1.0.0.jar",
+      "sha256": "41c62bcd55a231d4b61f07b81a8f2b0976ee65327a043554175ece1904a31755"
+    },
+    {
       "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
       "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+    },
+    {
+      "path": "mods/ParCool-1.20.1-3.4.3.3.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/ParCool-1.20.1-3.4.3.3.jar",
+      "sha256": "2ddef8752b5a1428035b95f29e62c81e33b80d37851681e1b928d8a01615c6e7"
+    },
+    {
+      "path": "mods/Paxi-1.20-Forge-4.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Paxi-1.20-Forge-4.0.jar",
+      "sha256": "dd18dd9696d099137b170076676e8411e3d8385af15941f68472f21167266f1a"
+    },
+    {
+      "path": "mods/Pehkui-3.8.2+1.20.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Pehkui-3.8.2%2B1.20.1-forge.jar",
+      "sha256": "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc"
+    },
+    {
+      "path": "mods/Placebo-1.20.1-8.6.3.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Placebo-1.20.1-8.6.3.jar",
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
     },
     {
       "path": "mods/plasmovoice-forge-1.20.1-2.1.16.jar",
@@ -1031,6 +976,11 @@
       "path": "mods/puffish_attributes-0.8.2-1.20-forge.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/puffish_attributes-0.8.2-1.20-forge.jar",
       "sha256": "6a7b6dad32da481891cde235ea8abd343733ccc5545b145de7bfa0670ae31d10"
+    },
+    {
+      "path": "mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "sha256": "f3077a9f817629b8e8929c1951042d1a1adc62d30b72adebd54d2b074a4faf4f"
     },
     {
       "path": "mods/pv-addon-broadcast-1.1.1.jar",
@@ -1058,6 +1008,11 @@
       "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"
     },
     {
+      "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Searchables-forge-1.20.1-1.0.3.jar",
+      "sha256": "461add180eb595004d3c9f5ac0ce337752e403077f96b38304800eadf01fb825"
+    },
+    {
       "path": "mods/simplehats-forge-1.20.1-0.4.0a.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/simplehats-forge-1.20.1-0.4.0a.jar",
       "sha256": "feda3e674f2db27da910344a7909bcdb88e0a7d3202a4d58426677e27a4e7f43"
@@ -1066,6 +1021,16 @@
       "path": "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
       "sha256": "642e385ffda914f1b9411f0a457fe5fb5e05aa160dc44392dec9a549c2bcec21"
+    },
+    {
+      "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+      "sha256": "a50357b4982132522f48afc6fa625c453359390f8180e4c72f6288ecd46dee3c"
+    },
+    {
+      "path": "mods/SkniroFurniture-1.5.2-1.20.1-Forge.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SkniroFurniture-1.5.2-1.20.1-Forge.jar",
+      "sha256": "157e1d32621d96d9fdd69533b6032e4372ecc73a63702c9f000e80081402ba3c"
     },
     {
       "path": "mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
@@ -1093,6 +1058,16 @@
       "sha256": "34e4c3ef79e882cc8d92f72f71e6acc04a1ef0f50ba57784316f6b1f70708ed6"
     },
     {
+      "path": "mods/SomeMoreBlocks@forge-1.20.1-1.0.7-bp.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SomeMoreBlocks%40forge-1.20.1-1.0.7-bp.jar",
+      "sha256": "e7190fc06a6a3692f7ddfae0d5681f746ae23feb66bfd097b49060eb39683a0b"
+    },
+    {
+      "path": "mods/SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
+      "sha256": "2736ac2dd52a7b3a188df454e61a4154cd36e273fa770f3ab89dcf6e732e88ad"
+    },
+    {
       "path": "mods/starcatcher-2.3.18-FORGE-1.20.1.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/starcatcher-2.3.18-FORGE-1.20.1.jar",
       "sha256": "df4ff40750fc98d123f5ee54dca62c663348e47fbe1fec226ceb94b93decd0ae"
@@ -1118,9 +1093,19 @@
       "sha256": "f27c7028ba08932986b170c06abcf991c98af14746ac045e237781b58ac5d82c"
     },
     {
+      "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha256": "c77a13e3879f9f991cf592abac60ad0c6d2ed17f5ff697ec2db3872b22902d4a"
+    },
+    {
       "path": "mods/traveloptics-6.3.0-1.20.1 (1).jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/traveloptics-6.3.0-1.20.1%20(1).jar",
       "sha256": "878a0fb5a2057de530698fd63091b9fa1c23af0139054af108e9d566840a0fa9"
+    },
+    {
+      "path": "mods/Twigs-1.20.1-3.1.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/Twigs-1.20.1-3.1.1.jar",
+      "sha256": "5adc1265827dcc0534940523a57366e9d58ba72800021b667469e02d48cf6640"
     },
     {
       "path": "mods/txnilib-forge-1.0.24-1.20.1.jar",
@@ -1133,9 +1118,24 @@
       "sha256": "f03014fabf2186a1dff69bbe2473b3373ab9d6c7d2ea8aa18e46b4f5c7dbacb2"
     },
     {
+      "path": "mods/WEFastJoin-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/WEFastJoin-1.1.0.jar",
+      "sha256": "8e94c6c3e2d5ea84f46d1b0bf5dc1e4954ee323adccb7aeaee1b0c95ed27db0d"
+    },
+    {
+      "path": "mods/WI-Zoom-1.6-MC1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/WI-Zoom-1.6-MC1.20.1.jar",
+      "sha256": "989d5653dfec7a1b355d62ceb2fb7c6c2ce5b6a912934f6b8c891c7d3d270d59"
+    },
+    {
       "path": "mods/worldedit-mod-7.2.15.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/worldedit-mod-7.2.15.jar",
       "sha256": "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
+    },
+    {
+      "path": "mods/WorldEditCUI-1.20+01.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/WorldEditCUI-1.20%2B01.jar",
+      "sha256": "6e1edd597a62bd70b552925b0d97fcee4527d93300d107554aaf087b98348f09"
     },
     {
       "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
@@ -1161,6 +1161,11 @@
       "path": "mods/youkaisfeasts-0.5.0.jar",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/youkaisfeasts-0.5.0.jar",
       "sha256": "c9388e329892c3c586954b341dab98d229b0afc84b10425f2f89fc1b98437999"
+    },
+    {
+      "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/mods/YungsApi-1.20-Forge-4.0.6.jar",
+      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
     },
     {
       "path": "mods/yuushya-1.20.1-forge-2.3.0.jar",
@@ -1198,14 +1203,14 @@
       "sha256": "a66e765feb4393e2e42e03385a4c192d3ead6facf7b1c9ecaf05d35d4914c036"
     },
     {
-      "path": "config/fancymenu/custom_gui_screens.txt",
-      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/config/fancymenu/custom_gui_screens.txt",
-      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
-    },
-    {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/config/fancymenu/customization/title_screen_layout.txt",
       "sha256": "deae88c5878a3e23e123afea1fb2985c9a8947fa892bba467a7c639a222d88bf"
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "url": "https://raw.githubusercontent.com/BOBDG111/Nexoria-modpack/main/config/fancymenu/custom_gui_screens.txt",
+      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
     },
     {
       "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
